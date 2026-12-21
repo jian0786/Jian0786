@@ -1,18 +1,18 @@
 <div align="center">
 
-# 你好，我是纪安 · Jian11323
+# 你好，我是纪安 · Jian0786
 
-<img width="220" height="220" align="right" alt="Jian Project" src="https://jian11323.github.io/assets/logo-mark.png" />
+<img width="220" height="220" align="right" alt="Jian Project" src="https://jian0786.github.io/assets/logo-mark.png" />
 
 **计算机爱好者 · 自学编程 · Jian Project**
 
-[![GitHub followers](https://img.shields.io/github/followers/Jian11323?style=social)](https://github.com/Jian11323)
-[![Stars](https://img.shields.io/github/stars/Jian11323?affiliations=OWNER&style=social)](https://github.com/Jian11323)
+[![GitHub followers](https://img.shields.io/github/followers/Jian0786?style=social)](https://github.com/Jian0786)
+[![Stars](https://img.shields.io/github/stars/Jian0786?affiliations=OWNER&style=social)](https://github.com/Jian0786)
 
-[![Moe Counter](https://count.getloli.com/get/@Jian11323?theme=moebooru)](https://github.com/Jian11323)
+[![Moe Counter](https://count.getloli.com/get/@Jian0786?theme=moebooru)](https://github.com/Jian0786)
 
 <p>
-  <a href="https://jian11323.github.io/">个人主页</a> ·
+  <a href="https://jian0786.github.io/">个人主页</a> ·
   <a href="https://sismotide.top/">sismotide.top</a> ·
   <a href="https://api.sismotide.top/">API 文档</a>
 </p>
@@ -29,7 +29,7 @@
 
 ## 🛠️ 在做什么
 
-* 🌍 **[StarQuake](https://github.com/Jian11323/StarQuake)**  
+* 🌍 **[StarQuake](https://github.com/Jian-Project-Center/StarQuake)**  
   纯 Rust 桌面端地震实时监看：多源预警 / 速报、地图波圈与测站烈度。  
   介绍与下载：[sismotide.top/starquake](https://sismotide.top/starquake)
 
@@ -38,14 +38,14 @@
   文档入口：[api.sismotide.top](https://api.sismotide.top/)
 
 * 🧩 **CysTerra 扩展**  
-  - [JianProject.CysTerra](https://github.com/Jian11323/JianProject.CysTerra)  
-  - [Pancakes.CysTerra](https://github.com/Jian11323/Pancakes.CysTerra)  
-  - [CysTerra.ExtensionRepo](https://github.com/Jian11323/CysTerra.ExtensionRepo)
+  - [JianProject.CysTerra](https://github.com/Jian-Project-Center/JianProject.CysTerra)  
+  - [Pancakes.CysTerra](https://github.com/Jian-Project-Center/Pancakes.CysTerra)  
+  - [CysTerra.ExtensionRepo](https://github.com/Jian0786/CysTerra.ExtensionRepo)
 
-* 📺 **[Rolling-Subtitle](https://github.com/Jian11323/Rolling-Subtitle)**  
+* 📺 **[Rolling-Subtitle](https://github.com/Jian-Project-Center/Rolling-Subtitle)**  
   地震情报滚动字幕（Python / PyQt5）
 
-* 🤖 **[astrbot_plugin_disaster_warning](https://github.com/Jian11323/astrbot_plugin_disaster_warning)**  
+* 🤖 **[astrbot_plugin_disaster_warning](https://github.com/Jian0786/astrbot_plugin_disaster_warning)**  
   AstrBot 多源灾害预警推送插件
 
 ## 💻 技术偏好
@@ -59,8 +59,8 @@
 
 | | |
 |---|---|
-| GitHub | https://github.com/Jian11323 |
-| Pages | https://jian11323.github.io/ |
+| GitHub | https://github.com/Jian0786 |
+| Pages | https://jian0786.github.io/ |
 | 主站 | https://sismotide.top/ |
 | API | https://api.sismotide.top/ |
 | StarQuake | https://sismotide.top/starquake |
